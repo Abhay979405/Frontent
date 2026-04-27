@@ -1,7 +1,19 @@
 {
   "name": "exam-portal-frontend",
   "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Abhay979405/Frontent#readme",
+  "bugs": {
+    "url": "https://github.com/Abhay979405/Frontent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abhay979405/Frontent.git"
+  },
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "eslint.config.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

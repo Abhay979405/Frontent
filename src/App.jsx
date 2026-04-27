@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import LandingPage from './components/LandingPage';
-import Login from './components/login';
+import Login from './components/Login';
 import Dashboard from './components/Dashboard';
 import ExamSchedule from './components/ExamSchedule';
 import MyExams from './components/MyExams';
